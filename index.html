@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FAF7F2" />
+    <link rel="manifest" href="/hearth-demo/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/hearth-demo/icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Hearth" />
+    <title>Hearth</title>
+    <script>
+      // GitHub Pages SPA fallback: 404.html stashes the deep-link path here, we restore it.
+      (function () {
+        try {
+          var r = sessionStorage.getItem("hearth-redirect");
+          if (r) { sessionStorage.removeItem("hearth-redirect"); history.replaceState(null, "", r); }
+        } catch (_) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/hearth-demo/assets/index-BubZo-oq.js"></script>
+    <link rel="stylesheet" crossorigin href="/hearth-demo/assets/index-DXLKDW9C.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
