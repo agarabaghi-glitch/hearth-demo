@@ -17,12 +17,18 @@
           var r = sessionStorage.getItem("hearth-redirect");
           if (r) { sessionStorage.removeItem("hearth-redirect"); history.replaceState(null, "", r); }
         } catch (_) {}
+        // A tablet's home-screen icon must open the tablet screen, not the family app.
+        if (/\/home\/?$/.test(location.pathname)) {
+          var m = document.querySelector('link[rel="manifest"]');
+          m.href = m.href.replace("manifest.webmanifest", "kiosk.webmanifest");
+          document.querySelector('meta[name="apple-mobile-web-app-title"]').content = "Hearth Tablet";
+        }
       })();
     </script>
-    <script type="module" crossorigin src="/hearth-demo/assets/index-CvVsRMiv.js"></script>
-    <link rel="stylesheet" crossorigin href="/hearth-demo/assets/index-Br7o-YEA.css">
+    <script type="module" crossorigin src="/hearth-demo/assets/index-CwR5SzVA.js"></script>
+    <link rel="stylesheet" crossorigin href="/hearth-demo/assets/index-B5kUFYsC.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>
